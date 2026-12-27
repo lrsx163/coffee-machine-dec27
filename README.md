@@ -13,8 +13,11 @@ the 160-character gate). No beans were consulted about the union vote.
 
 ```sh
 python3 -P -s main.py
-cat output/entry.txt
+cat output/entry.txt   # or /output/entry.txt when that directory exists
 ```
+
+The entry is a single line of 127 characters, so it stays inside the
+160-character gate with room for the beans to negotiate.
 
 ---
 
