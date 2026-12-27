@@ -7,7 +7,7 @@
 Drip-by-Drip Walkout — a coffee machine explains, in its own voice, why
 Monday's first cup is arriving one bargaining drip at a time. The program
 writes the one-line excuse to `/output/entry.txt` (127 characters, inside
-the 160-character gate).
+the 160-character gate). No beans were consulted about the union vote.
 
 ## Run it
 
